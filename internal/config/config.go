@@ -24,7 +24,6 @@ func MustLoad() *Config {
 	if configPath == "" {
 		flags := flag.String("config", "", "path to the configuration file")
 		flag.Parse()
-
 		configPath = *flags
 	}
 

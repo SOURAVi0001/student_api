@@ -25,7 +25,6 @@ const (
 func WriteJson(w http.ResponseWriter, status int, data interface{}) error {
 	w.Header().Set("Content-Type", "application/json")
 	w.WriteHeader(status)
-
 	return json.NewEncoder(w).Encode(data)
 }
 
@@ -50,4 +49,4 @@ func ValidationError(errs validator.ValidationErrors) Response {
 		Status: StatusError,
 		Error:  strings.Join(errMsgs, ", "),
 	}
-}
+ }
